@@ -36,7 +36,7 @@ function App() {
             */
             setCount((count) => count + 1);
             if (count % 2 === 0) {
-                console.log("Joseph")
+                console.log("Joseph :) ")
                 setTitle("Editar");
             } else {
                 console.log("Cruz")
